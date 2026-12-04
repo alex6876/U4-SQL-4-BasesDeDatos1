@@ -16,4 +16,5 @@ El trabajo consiste en transformar el modelo de datos desnormalizado en un esque
 Servir como respaldo y guia practica de implementacion SQL y manipulacion de datos sobre un modelo relacional normalizado en 3FN listo para ejecutarse y verificarse en un motor SQL.
 
 
+<img width="341" height="75" alt="4" src="https://github.com/user-attachments/assets/5deb062a-0e12-4823-92d6-61b1ae910fb3" />
 
